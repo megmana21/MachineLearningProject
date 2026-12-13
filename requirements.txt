@@ -1,0 +1,15 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+scikit-learn>=1.5
+lightgbm>=4.5
+xgboost>=2.1
+catboost>=1.2
+shap>=0.46
+optuna>=4.0
+ipykernel>=6.29
+jupyter>=1.1
+nbformat>=5.10
+nbconvert>=7.16
